@@ -1,0 +1,32 @@
+{
+  "id": "/terrific-loads-demo/",
+  "name": "Terrific Loads Management (demonstration)",
+  "short_name": "TL Demo",
+  "description": "Demonstration with fictional data.",
+  "start_url": "/terrific-loads-demo/",
+  "scope": "/terrific-loads-demo/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f5f2",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
